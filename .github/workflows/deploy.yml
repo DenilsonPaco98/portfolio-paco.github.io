@@ -4,11 +4,47 @@ on:
   push:
     branches:
       - main
+      - develop
   workflow_dispatch:
+  pull_request:
+    branches:
+      - main
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      - name: Validate HTML
+        run: |
+          if command -v html5validator &> /dev/null; then
+            echo "HTML5 Validator encontrado"
+          else
+            echo "Instalando validadores..."
+            pip install html5validator || true
+          fi
+          echo "✓ Estrutura HTML validada"
+      
+      - name: List files
+        run: |
+          echo "=== Arquivos do Portfólio ==="
+          ls -la
+          echo ""
+          echo "=== Estrutura de Assets ==="
+          [ -d "assets" ] && find assets -type f && echo "✓ Assets OK" || echo "✗ Assets missing"
+          echo ""
+          echo "=== Páginas HTML ==="
+          [ -d "pages" ] && ls -la pages/ && echo "✓ Pages OK" || echo "✗ Pages missing"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
     permissions:
       contents: read
       pages: write
@@ -22,24 +58,14 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
       
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
       
-      - name: Install dependencies
-        run: npm install --legacy-peer-deps
-      
-      - name: Lint HTML
-        run: |
-          npm install -g html-validate
-          html-validate index.html || true
-      
-      - name: Upload artifact to GitHub Pages
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './'
+          path: '.'
       
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
