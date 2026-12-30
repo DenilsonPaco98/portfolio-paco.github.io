@@ -20,8 +20,16 @@
         <li><a href="/portfolio-paco.github.io/pages/academic.html">Education</a></li>
         <li><a href="/portfolio-paco.github.io/pages/projects.html">Projects</a></li>
         <li><a href="/portfolio-paco.github.io/pages/contact.html">Contact</a></li>
-        <button class="theme-toggle" id="themeToggle">Dark</button>
       </ul>
+      
+      <div style="display: flex; gap: 1rem; align-items: center;">
+        <select id="langSelect" style="background: var(--bg-secondary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">
+          <option value="pt-BR">Português</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" style="background: var(--bg-secondary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">Dark</button>
+      </div>
     </div>
   </nav>
 
@@ -165,7 +173,9 @@
   </main>
 
   <script>
+    // ==========================================
     // Theme Toggle
+    // ==========================================
     const themeToggle = document.getElementById('themeToggle');
     const html = document.documentElement;
     const savedTheme = localStorage.getItem('theme') || 'light';
@@ -186,7 +196,38 @@
       updateThemeButton();
     });
 
+    // ==========================================
+    // Language Selector
+    // ==========================================
+    const langSelect = document.getElementById('langSelect');
+    const savedLang = localStorage.getItem('language') || 'pt-BR';
+    
+    langSelect.value = savedLang;
+    updateLanguage(savedLang);
+    
+    function updateLanguage(lang) {
+      const shortLang = lang.split('-')[0]; // 'pt', 'en', 'es'
+      const attrName = `data-${shortLang}`;
+      
+      document.querySelectorAll('[data-pt]').forEach(element => {
+        const text = element.getAttribute(attrName);
+        if (text) {
+          element.textContent = text;
+        }
+      });
+      
+      // Update HTML lang attribute
+      html.setAttribute('lang', lang);
+      localStorage.setItem('language', lang);
+    }
+    
+    langSelect.addEventListener('change', (e) => {
+      updateLanguage(e.target.value);
+    });
+
+    // ==========================================
     // Mobile Menu Toggle
+    // ==========================================
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
     
@@ -194,6 +235,7 @@
       navLinks.classList.toggle('active');
     });
 
+    // Close mobile menu when link is clicked
     navLinks.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         navLinks.classList.remove('active');

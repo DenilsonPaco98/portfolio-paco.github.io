@@ -15,17 +15,47 @@
   <!-- Navigation -->
   <nav>
     <div class="navbar-container">
-      <a href="/" class="logo">💻 Denilson Paco</a>
-      <button class="menu-toggle">☰</button>
-      <ul class="nav-links">
-        <li><a href="/">Home</a></li>
-        <li><a href="pages/about.html">Sobre</a></li>
-        <li><a href="pages/academic.html">Formação</a></li>
-        <li><a href="pages/certificates.html">Diplomas</a></li>
-        <li><a href="pages/projects.html">Projetos</a></li>
-        <li><a href="pages/contact.html">Contato</a></li>
-        <button class="theme-toggle">🌙 Escuro</button>
+      <a href="/portfolio-paco.github.io/" class="logo">D.P.Q</a>
+      <button class="menu-toggle" id="menuToggle">≡</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/portfolio-paco.github.io/" data-pt="Home" data-en="Home" data-es="Inicio">Home</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/about.html" data-pt="Sobre" data-en="About" data-es="Acerca">Sobre</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/academic.html" data-pt="Formação" data-en="Education" data-es="Educación">Formação</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/projects.html" data-pt="Projetos" data-en="Projects" data-es="Proyectos">Projetos</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/contact.html" data-pt="Contato" data-en="Contact" data-es="Contacto">Contato</a></li>
       </ul>
+      
+      <div style="display: flex; gap: 1rem; align-items: center;">
+        <!-- Language Selector -->
+        <select id="langSelect" class="lang-selector" style="
+          background: var(--bg-secondary);
+          border: 1px solid var(--border);
+          padding: 0.5rem 1rem;
+          border-radius: 6px;
+          cursor: pointer;
+          font-size: 0.9rem;
+          font-weight: 500;
+          color: var(--text-secondary);
+          transition: all 0.2s ease;
+        ">
+          <option value="pt-BR">Português</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+        </select>
+        
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" style="
+          background: var(--bg-secondary);
+          border: 1px solid var(--border);
+          padding: 0.5rem 1rem;
+          border-radius: 6px;
+          cursor: pointer;
+          font-size: 0.9rem;
+          font-weight: 500;
+          color: var(--text-secondary);
+          transition: all 0.2s ease;
+        ">Dark</button>
+      </div>
     </div>
   </nav>
 
@@ -34,13 +64,13 @@
     <section class="hero">
       <div class="container">
         <h1>Denilson Paco Quispe</h1>
-        <p class="subtitle">Machine Learning Engineer</p>
-        <p class="description">
-          Specialized in deep learning, computer vision, and scalable AI systems. Currently developing machine learning solutions at WhatsApp. Pursuing advanced certifications in AWS and generative AI technologies.
+        <p class="subtitle" data-pt="Engenheiro de Machine Learning" data-en="Machine Learning Engineer" data-es="Ingeniero de Machine Learning">Engenheiro de Machine Learning</p>
+        <p class="description" data-pt="Especializado em aprendizado profundo, visão computacional e sistemas de IA escaláveis. Atualmente desenvolvendo soluções de machine learning no WhatsApp. Perseguindo certificações avançadas em AWS e tecnologias de IA generativa." data-en="Specialized in deep learning, computer vision, and scalable AI systems. Currently developing machine learning solutions at WhatsApp. Pursuing advanced certifications in AWS and generative AI technologies." data-es="Especializado en aprendizaje profundo, visión por computadora y sistemas de IA escalables. Actualmente desarrollando soluciones de machine learning en WhatsApp. Persiguiendo certificaciones avanzadas en AWS y tecnologías de IA generativa.">
+          Especializado em aprendizado profundo, visão computacional e sistemas de IA escaláveis. Atualmente desenvolvendo soluções de machine learning no WhatsApp. Perseguindo certificações avançadas em AWS e tecnologias de IA generativa.
         </p>
         <div class="hero-actions">
-          <a href="/portfolio-paco.github.io/pages/about.html" class="btn btn-primary">View Experience</a>
-          <a href="/portfolio-paco.github.io/pages/projects.html" class="btn btn-secondary">View Projects</a>
+          <a href="/portfolio-paco.github.io/pages/about.html" class="btn btn-primary" data-pt="Ver Experiência" data-en="View Experience" data-es="Ver Experiencia">Ver Experiência</a>
+          <a href="/portfolio-paco.github.io/pages/projects.html" class="btn btn-secondary" data-pt="Ver Projetos" data-en="View Projects" data-es="Ver Proyectos">Ver Projetos</a>
         </div>
       </div>
     </section>
@@ -50,16 +80,16 @@
       <div class="container">
         <div class="grid grid-3">
           <div class="card">
-            <h3 style="color: var(--accent); margin-top: 0;">6+ Years</h3>
-            <p>Professional experience in ML and data science</p>
+            <h3 style="color: var(--accent); margin-top: 0;">6+ Anos</h3>
+            <p data-pt="Experiência profissional em ML e ciência de dados" data-en="Professional experience in ML and data science" data-es="Experiencia profesional en ML y ciencia de datos">Experiência profissional em ML e ciência de dados</p>
           </div>
           <div class="card">
             <h3 style="color: var(--accent); margin-top: 0;">10+</h3>
-            <p>Production ML systems deployed</p>
+            <p data-pt="Sistemas de ML em produção implantados" data-en="Production ML systems deployed" data-es="Sistemas de ML en producción implementados">Sistemas de ML em produção implantados</p>
           </div>
           <div class="card">
-            <h3 style="color: var(--accent); margin-top: 0;">Specialist</h3>
-            <p>Deep Learning, Computer Vision, NLP</p>
+            <h3 style="color: var(--accent); margin-top: 0;">Especialista</h3>
+            <p data-pt="Aprendizado Profundo, Visão Computacional, PLN" data-en="Deep Learning, Computer Vision, NLP" data-es="Aprendizaje Profundo, Visión por Computadora, PLN">Aprendizado Profundo, Visão Computacional, PLN</p>
           </div>
         </div>
       </div>
@@ -68,17 +98,17 @@
     <!-- Current Role -->
     <section>
       <div class="container">
-        <h2>Current Role</h2>
+        <h2 data-pt="Função Atual" data-en="Current Role" data-es="Función Actual">Função Atual</h2>
         <div class="card">
           <div style="display: flex; justify-content: space-between; align-items: start; gap: 1rem; flex-wrap: wrap;">
             <div>
-              <h3 style="margin-top: 0;">Machine Learning Engineer</h3>
+              <h3 style="margin-top: 0;" data-pt="Engenheiro de Machine Learning" data-en="Machine Learning Engineer" data-es="Ingeniero de Machine Learning">Engenheiro de Machine Learning</h3>
               <p class="experience-company">WhatsApp</p>
               <p class="experience-period">2024 - Present</p>
             </div>
-            <div class="skill-tag" style="background: #dcfce7; color: #16a34a; white-space: nowrap;">Currently Active</div>
+            <div class="skill-tag" style="background: #dcfce7; color: #16a34a; white-space: nowrap;" data-pt="Ativo no Momento" data-en="Currently Active" data-es="Actualmente Activo">Ativo no Momento</div>
           </div>
-          <p>Developing and optimizing machine learning models for messaging and communication features. Working on scalable AI infrastructure and production systems.</p>
+          <p data-pt="Desenvolvendo e otimizando modelos de machine learning para recursos de mensagens e comunicação. Trabalhando em infraestrutura de IA escalável e sistemas de produção." data-en="Developing and optimizing machine learning models for messaging and communication features. Working on scalable AI infrastructure and production systems." data-es="Desarrollo y optimización de modelos de machine learning para características de mensajes y comunicación. Trabajando en infraestructura de IA escalable y sistemas de producción.">Desenvolvendo e otimizando modelos de machine learning para recursos de mensagens e comunicação. Trabalhando em infraestrutura de IA escalável e sistemas de produção.</p>
         </div>
       </div>
     </section>
@@ -86,24 +116,24 @@
     <!-- Active Learning -->
     <section>
       <div class="container">
-        <h2>Continuous Learning</h2>
-        <p style="margin-bottom: 2rem;">Pursuing advanced education and certifications to stay at the forefront of ML and cloud technologies.</p>
+        <h2 data-pt="Aprendizado Contínuo" data-en="Continuous Learning" data-es="Aprendizaje Continuo">Aprendizado Contínuo</h2>
+        <p style="margin-bottom: 2rem;" data-pt="Perseguindo educação avançada e certificações para se manter na vanguarda das tecnologias de ML e nuvem." data-en="Pursuing advanced education and certifications to stay at the forefront of ML and cloud technologies." data-es="Persiguiendo educación avanzada y certificaciones para mantenerse a la vanguardia de las tecnologías de ML y la nube.">Perseguindo educação avançada e certificações para se manter na vanguarda das tecnologias de ML e nuvem.</p>
         
         <div class="grid grid-2">
           <div class="card">
-            <h3 style="margin-top: 0;">Specialization in Generative AI</h3>
-            <p class="experience-company" style="margin: 0.5rem 0;">Federal University of Goiás (UFG)</p>
-            <p class="experience-period">In Progress (2024-2025)</p>
-            <p>Advanced coursework in LLMs, prompt engineering, and generative AI applications.</p>
+            <h3 style="margin-top: 0;" data-pt="Especialização em IA Generativa" data-en="Specialization in Generative AI" data-es="Especialización en IA Generativa">Especialização em IA Generativa</h3>
+            <p class="experience-company" style="margin: 0.5rem 0;">Universidade Federal de Goiás (UFG)</p>
+            <p class="experience-period" data-pt="Em Andamento (2024-2025)" data-en="In Progress (2024-2025)" data-es="En Curso (2024-2025)">Em Andamento (2024-2025)</p>
+            <p data-pt="Coursework avançado em LLMs, engenharia de prompts e aplicações de IA generativa." data-en="Advanced coursework in LLMs, prompt engineering, and generative AI applications." data-es="Coursework avanzado en LLMs, ingeniería de prompts y aplicaciones de IA generativa.">Coursework avançado em LLMs, engenharia de prompts e aplicações de IA generativa.</p>
             <p style="margin-top: 1rem; font-size: 0.9rem;">
-              <a href="https://akcit.ufg.br/rh/especializacoes/iagenerativa" target="_blank" rel="noopener noreferrer">Learn more →</a>
+              <a href="https://akcit.ufg.br/rh/especializacoes/iagenerativa" target="_blank" rel="noopener noreferrer" data-pt="Saiba mais →" data-en="Learn more →" data-es="Aprende más →">Saiba mais →</a>
             </p>
           </div>
 
           <div class="card">
-            <h3 style="margin-top: 0;">AWS Certifications Track</h3>
+            <h3 style="margin-top: 0;" data-pt="Trilha de Certificações AWS" data-en="AWS Certifications Track" data-es="Pista de Certificaciones AWS">Trilha de Certificações AWS</h3>
             <p class="experience-company" style="margin: 0.5rem 0;">Amazon Web Services</p>
-            <p class="experience-period">In Progress</p>
+            <p class="experience-period" data-pt="Em Andamento" data-en="In Progress" data-es="En Curso">Em Andamento</p>
             <ul style="margin: 1rem 0; list-style: none; padding: 0;">
               <li style="padding: 0.5rem 0; display: flex; align-items: center; gap: 0.5rem;">
                 <span style="color: #16a34a; font-weight: bold;">✓</span>
@@ -115,7 +145,7 @@
               </li>
               <li style="padding: 0.5rem 0; display: flex; align-items: center; gap: 0.5rem;">
                 <span style="color: #ea580c; font-weight: bold;">→</span>
-                <span>AWS Generative AI Professional (Planned)</span>
+                <span data-pt="AWS Generative AI Professional (Planejado)" data-en="AWS Generative AI Professional (Planned)" data-es="AWS Generative AI Professional (Planeado)">AWS Generative AI Professional (Planejado)</span>
               </li>
             </ul>
           </div>
@@ -126,16 +156,16 @@
     <!-- Tech Stack -->
     <section>
       <div class="container">
-        <h2>Technical Stack</h2>
+        <h2 data-pt="Stack Técnico" data-en="Technical Stack" data-es="Stack Técnico">Stack Técnico</h2>
         
         <div class="cert-category">
-          <h4>Machine Learning & AI</h4>
+          <h4 data-pt="Machine Learning & IA" data-en="Machine Learning & AI" data-es="Machine Learning & IA">Machine Learning & IA</h4>
           <div class="skills-list">
             <span class="skill-tag">TensorFlow</span>
             <span class="skill-tag">PyTorch</span>
             <span class="skill-tag">Scikit-learn</span>
-            <span class="skill-tag">Deep Learning</span>
-            <span class="skill-tag">Computer Vision</span>
+            <span class="skill-tag" data-pt="Aprendizado Profundo" data-en="Deep Learning" data-es="Aprendizaje Profundo">Deep Learning</span>
+            <span class="skill-tag" data-pt="Visão Computacional" data-en="Computer Vision" data-es="Visión por Computadora">Computer Vision</span>
             <span class="skill-tag">NLP</span>
             <span class="skill-tag">Transformers</span>
             <span class="skill-tag">MLOps</span>
@@ -143,7 +173,7 @@
         </div>
 
         <div class="cert-category">
-          <h4>Languages & Frameworks</h4>
+          <h4 data-pt="Linguagens & Frameworks" data-en="Languages & Frameworks" data-es="Lenguajes y Marcos">Linguagens & Frameworks</h4>
           <div class="skills-list">
             <span class="skill-tag">Python</span>
             <span class="skill-tag">SQL</span>
@@ -157,7 +187,7 @@
         </div>
 
         <div class="cert-category">
-          <h4>Cloud & DevOps</h4>
+          <h4 data-pt="Nuvem & DevOps" data-en="Cloud & DevOps" data-es="Nube y DevOps">Nuvem & DevOps</h4>
           <div class="skills-list">
             <span class="skill-tag">AWS SageMaker</span>
             <span class="skill-tag">AWS Lambda</span>
@@ -176,13 +206,15 @@
     <footer>
       <div class="container">
         <p style="margin-bottom: 0;">Denilson Paco Quispe | Machine Learning Engineer</p>
-        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem;">Last updated: December 2024</p>
+        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem;" data-pt="Última atualização: Dezembro 2024" data-en="Last updated: December 2024" data-es="Última actualización: Diciembre 2024">Última atualização: Dezembro 2024</p>
       </div>
     </footer>
   </main>
 
   <script>
+    // ==========================================
     // Theme Toggle
+    // ==========================================
     const themeToggle = document.getElementById('themeToggle');
     const html = document.documentElement;
     const savedTheme = localStorage.getItem('theme') || 'light';
@@ -203,7 +235,38 @@
       updateThemeButton();
     });
 
+    // ==========================================
+    // Language Selector
+    // ==========================================
+    const langSelect = document.getElementById('langSelect');
+    const savedLang = localStorage.getItem('language') || 'pt-BR';
+    
+    langSelect.value = savedLang;
+    updateLanguage(savedLang);
+    
+    function updateLanguage(lang) {
+      const shortLang = lang.split('-')[0]; // 'pt', 'en', 'es'
+      const attrName = `data-${shortLang}`;
+      
+      document.querySelectorAll('[data-pt]').forEach(element => {
+        const text = element.getAttribute(attrName);
+        if (text) {
+          element.textContent = text;
+        }
+      });
+      
+      // Update HTML lang attribute
+      html.setAttribute('lang', lang);
+      localStorage.setItem('language', lang);
+    }
+    
+    langSelect.addEventListener('change', (e) => {
+      updateLanguage(e.target.value);
+    });
+
+    // ==========================================
     // Mobile Menu Toggle
+    // ==========================================
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
     

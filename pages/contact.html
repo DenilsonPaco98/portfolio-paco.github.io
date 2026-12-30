@@ -6,23 +6,30 @@
   <meta name="description" content="Contato - Denilson Paco Quispe">
   <title>Contato - Denilson Paco Quispe</title>
   <base href="/portfolio-paco.github.io/">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style-professional.css">
 </head>
 <body>
   <!-- Navigation -->
   <nav>
     <div class="navbar-container">
-      <a href="/portfolio-paco.github.io/" class="logo">💻 Denilson Paco</a>
-      <button class="menu-toggle">☰</button>
-      <ul class="nav-links">
+      <a href="/portfolio-paco.github.io/" class="logo">D.P.Q</a>
+      <button class="menu-toggle" id="menuToggle">≡</button>
+      <ul class="nav-links" id="navLinks">
         <li><a href="/portfolio-paco.github.io/">Home</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/about.html">Sobre</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/academic.html">Formação</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/certificates.html">Diplomas</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/projects.html">Projetos</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/contact.html">Contato</a></li>
-        <button class="theme-toggle">🌙 Escuro</button>
+        <li><a href="/portfolio-paco.github.io/pages/about.html">About</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/academic.html">Education</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/projects.html">Projects</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/contact.html">Contact</a></li>
       </ul>
+      
+      <div style="display: flex; gap: 1rem; align-items: center;">
+        <select id="langSelect" style="background: var(--bg-secondary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">
+          <option value="pt-BR">Português</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" style="background: var(--bg-secondary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">Dark</button>
+      </div>
     </div>
   </nav>
 
@@ -185,6 +192,75 @@
     <p>&copy; 2024-2025 Denilson Paco Quispe. Todos os direitos reservados.</p>
   </footer>
 
-  <script src="assets/js/script.js"></script>
+  <script>
+    // ==========================================
+    // Theme Toggle
+    // ==========================================
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    
+    html.setAttribute('data-theme', savedTheme);
+    updateThemeButton();
+    
+    function updateThemeButton() {
+      const currentTheme = html.getAttribute('data-theme');
+      themeToggle.textContent = currentTheme === 'light' ? 'Dark' : 'Light';
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      updateThemeButton();
+    });
+
+    // ==========================================
+    // Language Selector
+    // ==========================================
+    const langSelect = document.getElementById('langSelect');
+    const savedLang = localStorage.getItem('language') || 'pt-BR';
+    
+    langSelect.value = savedLang;
+    updateLanguage(savedLang);
+    
+    function updateLanguage(lang) {
+      const shortLang = lang.split('-')[0]; // 'pt', 'en', 'es'
+      const attrName = `data-${shortLang}`;
+      
+      document.querySelectorAll('[data-pt]').forEach(element => {
+        const text = element.getAttribute(attrName);
+        if (text) {
+          element.textContent = text;
+        }
+      });
+      
+      // Update HTML lang attribute
+      html.setAttribute('lang', lang);
+      localStorage.setItem('language', lang);
+    }
+    
+    langSelect.addEventListener('change', (e) => {
+      updateLanguage(e.target.value);
+    });
+
+    // ==========================================
+    // Mobile Menu Toggle
+    // ==========================================
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close mobile menu when link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
 </body>
 </html>
