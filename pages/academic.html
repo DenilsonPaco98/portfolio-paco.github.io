@@ -3,208 +3,324 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Formação Acadêmica - Denilson Paco Quispe">
-  <title>Formação Acadêmica - Denilson Paco Quispe</title>
+  <meta name="description" content="Education, certifications, and continuous learning of Denilson Paco Quispe">
+  <title>Education | Denilson Paco Quispe</title>
   <base href="/portfolio-paco.github.io/">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style-professional.css">
 </head>
 <body>
   <!-- Navigation -->
   <nav>
     <div class="navbar-container">
-      <a href="/portfolio-paco.github.io/" class="logo">💻 Denilson Paco</a>
-      <button class="menu-toggle">☰</button>
-      <ul class="nav-links">
+      <a href="/portfolio-paco.github.io/" class="logo">D.P.Q</a>
+      <button class="menu-toggle" id="menuToggle">≡</button>
+      <ul class="nav-links" id="navLinks">
         <li><a href="/portfolio-paco.github.io/">Home</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/about.html">Sobre</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/academic.html">Formação</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/certificates.html">Diplomas</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/projects.html">Projetos</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/contact.html">Contato</a></li>
-        <button class="theme-toggle">🌙 Escuro</button>
+        <li><a href="/portfolio-paco.github.io/pages/about.html">About</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/academic.html">Education</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/projects.html">Projects</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/contact.html">Contact</a></li>
+        <button class="theme-toggle" id="themeToggle">Dark</button>
       </ul>
     </div>
   </nav>
 
-  <!-- Academic Section -->
-  <section class="section">
-    <h2 class="section-title">Formação Acadêmica</h2>
-    <div class="academic-items">
-      <div class="academic-card">
-        <h3>🎓 Pós-Graduação em Deep Learning</h3>
-        <p class="institution">Universidade Estadual Autônoma de Hidalgo</p>
-        <p class="year">2021 - 2023</p>
-        <p>
-          Especialização focada em redes neurais profundas, transfer learning e otimização de modelos. 
-          Desenvolvimento de tese sobre classificação de imagens médicas usando CNNs.
+  <main>
+    <!-- Page Header -->
+    <section>
+      <div class="container" style="padding-top: 2rem; padding-bottom: 0;">
+        <h1>Education & Certifications</h1>
+        <p style="font-size: 1.1rem; max-width: 800px;">
+          Formal education in Computer Science with specialization in Machine Learning. Active pursuit of advanced certifications in cloud computing and generative AI.
         </p>
       </div>
+    </section>
 
-      <div class="academic-card">
-        <h3>🎓 Bacharelado em Ciência da Computação</h3>
-        <p class="institution">Universidade Federal Autônoma de Coahuila</p>
-        <p class="year">2016 - 2020</p>
-        <p>
-          Formação sólida em estruturas de dados, algoritmos, programação e matemática aplicada. 
-          Desenvolvimento de vários projetos acadêmicos com foco em automação e análise de dados.
-        </p>
-      </div>
+    <!-- Formal Education -->
+    <section>
+      <div class="container">
+        <h2>Formal Education</h2>
 
-      <div class="academic-card">
-        <h3>📜 Certificação AWS Certified Solutions Architect</h3>
-        <p class="institution">Amazon Web Services</p>
-        <p class="year">2022</p>
-        <p>
-          Certificação profissional validando competências em design e deploy de arquiteturas escaláveis 
-          na AWS. Conhecimento em EC2, S3, RDS, Lambda e outros serviços.
-        </p>
-      </div>
+        <div class="education-item">
+          <h3 style="margin-top: 0;">Bachelor of Science in Computer Science</h3>
+          <p class="education-school">Federal University of Goiás (UFG)</p>
+          <p class="education-period">2016 - 2020</p>
+          <p>
+            Comprehensive computer science education with focus on algorithms, data structures, software engineering, and theoretical computer science. Developed strong foundations in mathematics and computer architecture.
+          </p>
+        </div>
 
-      <div class="academic-card">
-        <h3>📜 Certificação TensorFlow Developer</h3>
-        <p class="institution">Google</p>
-        <p class="year">2021</p>
-        <p>
-          Validação de habilidades em desenvolvimento de modelos de deep learning usando TensorFlow. 
-          Inclui CNNs, RNNs, processamento de linguagem natural e otimização de modelos.
-        </p>
-      </div>
-
-      <div class="academic-card">
-        <h3>📜 Certificação Machine Learning Specialist</h3>
-        <p class="institution">Coursera / DeepLearning.AI</p>
-        <p class="year">2021</p>
-        <p>
-          Especialização em machine learning com aplicações práticas. Cobertura de supervised learning, 
-          unsupervised learning e structured data.
-        </p>
-      </div>
-
-      <div class="academic-card">
-        <h3>📜 Certificação Kubernetes Administrator</h3>
-        <p class="institution">Linux Foundation</p>
-        <p class="year">2022</p>
-        <p>
-          Validação de conhecimentos em administração e operacionalização de clusters Kubernetes. 
-          Essencial para deployment e escalabilidade de modelos.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills by Category -->
-  <section class="section" style="background: var(--color-bg-secondary);">
-    <h2 class="section-title">Competências Técnicas</h2>
-    <div class="skills-grid">
-      <div class="skill-category">
-        <h3>🤖 Machine Learning</h3>
-        <div class="skill-list">
-          <span class="skill-badge">Supervised Learning</span>
-          <span class="skill-badge">Unsupervised Learning</span>
-          <span class="skill-badge">Deep Learning</span>
-          <span class="skill-badge">Transfer Learning</span>
-          <span class="skill-badge">Model Tuning</span>
-          <span class="skill-badge">Feature Engineering</span>
+        <div class="education-item">
+          <h3 style="margin-top: 0;">Specialization in Deep Learning</h3>
+          <p class="education-school">Federal University of Goiás (UFG)</p>
+          <p class="education-period">2021 - 2023</p>
+          <p>
+            Advanced coursework in deep learning, neural networks, convolutional architectures, recurrent networks, and transformer models. Practical experience with TensorFlow and PyTorch frameworks.
+          </p>
         </div>
       </div>
+    </section>
 
-      <div class="skill-category">
-        <h3>👁️ Computer Vision</h3>
-        <div class="skill-list">
-          <span class="skill-badge">Image Classification</span>
-          <span class="skill-badge">Object Detection</span>
-          <span class="skill-badge">Semantic Segmentation</span>
-          <span class="skill-badge">Face Recognition</span>
-          <span class="skill-badge">OpenCV</span>
-          <span class="skill-badge">YOLO</span>
+    <!-- Active Specializations -->
+    <section>
+      <div class="container">
+        <h2>Ongoing Specializations</h2>
+
+        <div class="cert-item" style="border-left: 3px solid #ea580c;">
+          <div class="cert-item-content">
+            <h3 style="margin: 0 0 0.5rem 0;">Specialization in Generative AI</h3>
+            <p class="cert-item-issuer" style="margin: 0;">Federal University of Goiás (UFG)</p>
+            <p class="experience-period" style="margin: 0.5rem 0;">In Progress - 2024/2025</p>
+            <p style="margin: 1rem 0;">
+              Advanced specialization focused on large language models, prompt engineering, generative AI architectures, and practical applications. Building expertise in modern AI systems.
+            </p>
+            <p style="margin: 0;">
+              <a href="https://akcit.ufg.br/rh/especializacoes/iagenerativa" target="_blank" rel="noopener noreferrer">View Program Details →</a>
+            </p>
+          </div>
+          <div class="cert-status status-in-progress">In Progress</div>
         </div>
       </div>
+    </section>
 
-      <div class="skill-category">
-        <h3>💬 Natural Language Processing</h3>
-        <div class="skill-list">
-          <span class="skill-badge">Text Classification</span>
-          <span class="skill-badge">Sentiment Analysis</span>
-          <span class="skill-badge">Named Entity Recognition</span>
-          <span class="skill-badge">Transformers</span>
-          <span class="skill-badge">NLTK</span>
-          <span class="skill-badge">spaCy</span>
+    <!-- Professional Certifications -->
+    <section>
+      <div class="container">
+        <h2>Professional Certifications</h2>
+
+        <div class="cert-category">
+          <h4>Amazon Web Services (AWS)</h4>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">AWS Certified Solutions Architect Associate</p>
+                <p class="cert-item-issuer">Amazon Web Services</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">AWS Certified Machine Learning Associate</p>
+                <p class="cert-item-issuer">Amazon Web Services</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">AWS Certified Generative AI Professional (Planned)</p>
+                <p class="cert-item-issuer">Amazon Web Services</p>
+                <p style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-secondary);">
+                  Targeted for 2025 | Advanced certification in generative AI on AWS platform
+                </p>
+              </div>
+              <div class="cert-status status-in-progress">Planned</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-category">
+          <h4>Machine Learning & AI</h4>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">TensorFlow Developer Certificate</p>
+                <p class="cert-item-issuer">Google</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">Machine Learning Specialist Certification</p>
+                <p class="cert-item-issuer">Coursera / Andrew Ng</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-category">
+          <h4>Cloud & DevOps</h4>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">Kubernetes Administrator Certification</p>
+                <p class="cert-item-issuer">Linux Foundation</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">Docker & Container Orchestration</p>
+                <p class="cert-item-issuer">Linux Academy</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-category">
+          <h4>Data Science & Programming</h4>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">Advanced Python for Data Science</p>
+                <p class="cert-item-issuer">Coursera</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+
+            <div class="cert-item">
+              <div class="cert-item-content">
+                <p class="cert-item-name">SQL for Data Analysis & Manipulation</p>
+                <p class="cert-item-issuer">LinkedIn Learning</p>
+              </div>
+              <div class="cert-status status-active">Certified</div>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="skill-category">
-        <h3>🔧 Linguagens de Programação</h3>
-        <div class="skill-list">
-          <span class="skill-badge">Python 3.x</span>
-          <span class="skill-badge">SQL</span>
-          <span class="skill-badge">JavaScript</span>
-          <span class="skill-badge">Java</span>
-          <span class="skill-badge">Bash/Shell</span>
-          <span class="skill-badge">R</span>
+    <!-- Technical Expertise -->
+    <section>
+      <div class="container">
+        <h2>Technical Expertise by Domain</h2>
+
+        <div class="grid grid-2">
+          <div>
+            <h3>Machine Learning</h3>
+            <div class="skills-list">
+              <span class="skill-tag">Supervised Learning</span>
+              <span class="skill-tag">Unsupervised Learning</span>
+              <span class="skill-tag">Deep Learning</span>
+              <span class="skill-tag">Transfer Learning</span>
+              <span class="skill-tag">Ensemble Methods</span>
+              <span class="skill-tag">Feature Engineering</span>
+              <span class="skill-tag">Model Evaluation</span>
+              <span class="skill-tag">Hyperparameter Tuning</span>
+            </div>
+          </div>
+
+          <div>
+            <h3>Computer Vision</h3>
+            <div class="skills-list">
+              <span class="skill-tag">Object Detection</span>
+              <span class="skill-tag">Image Classification</span>
+              <span class="skill-tag">Semantic Segmentation</span>
+              <span class="skill-tag">Instance Segmentation</span>
+              <span class="skill-tag">Face Recognition</span>
+              <span class="skill-tag">Image Processing</span>
+              <span class="skill-tag">CNN Architectures</span>
+              <span class="skill-tag">YOLO, ResNet, VGG</span>
+            </div>
+          </div>
+
+          <div>
+            <h3>Natural Language Processing</h3>
+            <div class="skills-list">
+              <span class="skill-tag">Text Classification</span>
+              <span class="skill-tag">Sentiment Analysis</span>
+              <span class="skill-tag">Named Entity Recognition</span>
+              <span class="skill-tag">Machine Translation</span>
+              <span class="skill-tag">Question Answering</span>
+              <span class="skill-tag">Transformers</span>
+              <span class="skill-tag">BERT, GPT</span>
+              <span class="skill-tag">Word Embeddings</span>
+            </div>
+          </div>
+
+          <div>
+            <h3>Cloud & Infrastructure</h3>
+            <div class="skills-list">
+              <span class="skill-tag">AWS SageMaker</span>
+              <span class="skill-tag">AWS Lambda</span>
+              <span class="skill-tag">AWS S3</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Kubernetes</span>
+              <span class="skill-tag">CI/CD Pipelines</span>
+              <span class="skill-tag">GitHub Actions</span>
+              <span class="skill-tag">Linux Administration</span>
+            </div>
+          </div>
+
+          <div>
+            <h3>Data & Analytics</h3>
+            <div class="skills-list">
+              <span class="skill-tag">Data Wrangling</span>
+              <span class="skill-tag">Statistical Analysis</span>
+              <span class="skill-tag">Data Visualization</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">Apache Spark</span>
+              <span class="skill-tag">Big Data</span>
+            </div>
+          </div>
+
+          <div>
+            <h3>Programming Languages</h3>
+            <div class="skills-list">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">Bash</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">FastAPI</span>
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">REST APIs</span>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="skill-category">
-        <h3>📊 Data & Analysis</h3>
-        <div class="skill-list">
-          <span class="skill-badge">Pandas</span>
-          <span class="skill-badge">NumPy</span>
-          <span class="skill-badge">SciPy</span>
-          <span class="skill-badge">Matplotlib</span>
-          <span class="skill-badge">Plotly</span>
-          <span class="skill-badge">Seaborn</span>
-        </div>
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p style="margin-bottom: 0;">Denilson Paco Quispe | Machine Learning Engineer</p>
       </div>
+    </footer>
+  </main>
 
-      <div class="skill-category">
-        <h3>☁️ Cloud & DevOps</h3>
-        <div class="skill-list">
-          <span class="skill-badge">AWS (EC2, S3, RDS)</span>
-          <span class="skill-badge">Docker</span>
-          <span class="skill-badge">Kubernetes</span>
-          <span class="skill-badge">CI/CD Pipelines</span>
-          <span class="skill-badge">Git/GitHub</span>
-          <span class="skill-badge">Linux</span>
-        </div>
-      </div>
+  <script>
+    // Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    
+    html.setAttribute('data-theme', savedTheme);
+    updateThemeButton();
+    
+    function updateThemeButton() {
+      const currentTheme = html.getAttribute('data-theme');
+      themeToggle.textContent = currentTheme === 'light' ? 'Dark' : 'Light';
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      updateThemeButton();
+    });
 
-      <div class="skill-category">
-        <h3>🗄️ Databases</h3>
-        <div class="skill-list">
-          <span class="skill-badge">PostgreSQL</span>
-          <span class="skill-badge">MongoDB</span>
-          <span class="skill-badge">Redis</span>
-          <span class="skill-badge">Elasticsearch</span>
-          <span class="skill-badge">Firebase</span>
-          <span class="skill-badge">SQLite</span>
-        </div>
-      </div>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
 
-      <div class="skill-category">
-        <h3>🛠️ Frameworks & Libraries</h3>
-        <div class="skill-list">
-          <span class="skill-badge">TensorFlow/Keras</span>
-          <span class="skill-badge">PyTorch</span>
-          <span class="skill-badge">Scikit-learn</span>
-          <span class="skill-badge">FastAPI</span>
-          <span class="skill-badge">Flask</span>
-          <span class="skill-badge">Jupyter</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="social-links">
-      <a href="https://github.com" target="_blank">🐙 GitHub</a>
-      <a href="https://linkedin.com" target="_blank">💼 LinkedIn</a>
-      <a href="https://twitter.com" target="_blank">𝕏 Twitter</a>
-      <a href="mailto:denilson@example.com">✉️ Email</a>
-    </div>
-    <p>&copy; 2024-2025 Denilson Paco Quispe. Todos os direitos reservados.</p>
-  </footer>
-
-  <script src="assets/js/script.js"></script>
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
 </body>
 </html>

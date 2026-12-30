@@ -3,241 +3,265 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Galeria de Diplomas e Certificados - Denilson Paco Quispe">
-  <title>Diplomas e Certificados - Denilson Paco Quispe</title>
+  <meta name="description" content="Contact information for Denilson Paco Quispe, ML Engineer">
+  <title>Contact | Denilson Paco Quispe</title>
   <base href="/portfolio-paco.github.io/">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <style>
-    .lightbox {
-      display: none;
-      position: fixed;
-      z-index: 2000;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      overflow: auto;
-      background-color: rgba(0, 0, 0, 0.8);
-      justify-content: center;
-      align-items: center;
-      animation: fadeIn 0.3s ease;
-    }
-
-    .lightbox-content {
-      background-color: var(--color-bg);
-      padding: 2rem;
-      border-radius: 15px;
-      max-width: 90%;
-      max-height: 90vh;
-      position: relative;
-      box-shadow: 0 10px 60px var(--color-shadow);
-      overflow-y: auto;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      right: 2rem;
-      top: 2rem;
-      font-size: 2.5rem;
-      font-weight: bold;
-      color: var(--color-text);
-      cursor: pointer;
-      transition: color 0.2s;
-      background: none;
-      border: none;
-      padding: 0;
-    }
-
-    .lightbox-close:hover {
-      color: var(--color-accent);
-    }
-
-    .lightbox-content img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 10px;
-      margin-bottom: 1.5rem;
-    }
-
-    .lightbox-info h3 {
-      color: var(--color-primary);
-      margin-bottom: 0.5rem;
-      font-size: 1.3rem;
-    }
-
-    .lightbox-info p {
-      color: var(--color-text-light);
-      line-height: 1.6;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/style-professional.css">
 </head>
 <body>
   <!-- Navigation -->
   <nav>
     <div class="navbar-container">
-      <a href="/portfolio-paco.github.io/" class="logo">💻 Denilson Paco</a>
-      <button class="menu-toggle">☰</button>
-      <ul class="nav-links">
+      <a href="/portfolio-paco.github.io/" class="logo">D.P.Q</a>
+      <button class="menu-toggle" id="menuToggle">≡</button>
+      <ul class="nav-links" id="navLinks">
         <li><a href="/portfolio-paco.github.io/">Home</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/about.html">Sobre</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/academic.html">Formação</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/certificates.html">Diplomas</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/projects.html">Projetos</a></li>
-        <li><a href="/portfolio-paco.github.io/pages/contact.html">Contato</a></li>
-        <button class="theme-toggle">🌙 Escuro</button>
+        <li><a href="/portfolio-paco.github.io/pages/about.html">About</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/academic.html">Education</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/projects.html">Projects</a></li>
+        <li><a href="/portfolio-paco.github.io/pages/contact.html">Contact</a></li>
+        <button class="theme-toggle" id="themeToggle">Dark</button>
       </ul>
     </div>
   </nav>
 
-  <!-- Certificates Gallery Section -->
-  <section class="section">
-    <h2 class="section-title">Diplomas e Certificados</h2>
-    <p style="color: var(--color-text-light); margin-bottom: 3rem; font-size: 1.1rem;">
-      Clique em qualquer certificado para visualizar em detalhes
-    </p>
+  <main>
+    <!-- Page Header -->
+    <section>
+      <div class="container" style="padding-top: 2rem; padding-bottom: 0;">
+        <h1>Get in Touch</h1>
+        <p style="font-size: 1.1rem; max-width: 800px;">
+          Open to discussing machine learning projects, consulting opportunities, and collaboration on AI initiatives. Feel free to reach out through any of the channels below.
+        </p>
+      </div>
+    </section>
 
-    <div class="gallery">
-      <!-- Diploma 1 -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          📜
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>Pós-Graduação Deep Learning</h3>
-          <p>UEAH - 2023</p>
+    <!-- Contact Information -->
+    <section>
+      <div class="container">
+        <div class="grid grid-2">
+          <!-- Contact Details -->
+          <div>
+            <h2>Contact Information</h2>
+            
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-label">Email</div>
+                <div class="contact-value">
+                  <a href="mailto:denilson.paco@gmail.com">denilson.paco@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value">
+                  <a href="https://linkedin.com/in/denilson-paco" target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/denilson-paco
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-label">GitHub</div>
+                <div class="contact-value">
+                  <a href="https://github.com/DenilsonPaco98" target="_blank" rel="noopener noreferrer">
+                    github.com/DenilsonPaco98
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-label">Twitter/X</div>
+                <div class="contact-value">
+                  <a href="https://twitter.com/denilsonpaco" target="_blank" rel="noopener noreferrer">
+                    @denilsonpaco
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-label">Location</div>
+                <div class="contact-value">
+                  Goiás, Brazil
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem; padding: 1.5rem; background: var(--bg-secondary); border-radius: 8px; border-left: 3px solid var(--accent);">
+              <h4 style="margin-top: 0;">Response Time</h4>
+              <p style="margin-bottom: 0;">Typically respond to messages within 24-48 hours. For urgent matters, please note in your message.</p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div>
+            <h2>Send a Message</h2>
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name" 
+                  class="form-input" 
+                  placeholder="Your name" 
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email" 
+                  class="form-input" 
+                  placeholder="your.email@example.com" 
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input 
+                  type="text" 
+                  id="subject" 
+                  name="subject" 
+                  class="form-input" 
+                  placeholder="What is this about?" 
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  class="form-textarea" 
+                  placeholder="Your message..." 
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Send Message</button>
+              <p id="formMessage" style="margin-top: 1rem; display: none; text-align: center;"></p>
+            </form>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Diploma 2 -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          🎓
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>Bacharelado em Ciência da Computação</h3>
-          <p>UFAC - 2020</p>
+    <!-- Professional Information -->
+    <section>
+      <div class="container">
+        <h2>Professional Availability</h2>
+        
+        <div class="grid grid-2">
+          <div class="card">
+            <h3 style="margin-top: 0;">Current Focus</h3>
+            <p>
+              Actively working as ML Engineer at WhatsApp. Open to consulting opportunities and collaborative projects on machine learning and AI systems.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-top: 0;">Consulting & Collaboration</h3>
+            <p>
+              Available for technical consulting, code reviews, and architecture discussions. Preferred topics: ML systems design, deep learning, production deployment, and AWS solutions.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-top: 0;">Speaking & Writing</h3>
+            <p>
+              Interested in speaking engagements, technical articles, and knowledge sharing. Topics: machine learning best practices, cloud deployment, and AI engineering.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-top: 0;">Technology Stack</h3>
+            <p>
+              Specialized discussions on Python, TensorFlow, PyTorch, AWS, Kubernetes, and machine learning best practices. Happy to discuss your tech challenges.
+            </p>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Certificado AWS -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #fa7e1e 0%, #fdb15c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          ☁️
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>AWS Certified Solutions Architect</h3>
-          <p>AWS - 2022</p>
-        </div>
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p style="margin-bottom: 0;">Denilson Paco Quispe | Machine Learning Engineer</p>
       </div>
+    </footer>
+  </main>
 
-      <!-- Certificado TensorFlow -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          🤖
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>TensorFlow Developer Certificate</h3>
-          <p>Google - 2021</p>
-        </div>
-      </div>
+  <script>
+    // Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    
+    html.setAttribute('data-theme', savedTheme);
+    updateThemeButton();
+    
+    function updateThemeButton() {
+      const currentTheme = html.getAttribute('data-theme');
+      themeToggle.textContent = currentTheme === 'light' ? 'Dark' : 'Light';
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      updateThemeButton();
+    });
 
-      <!-- Certificado ML Specialist -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          📊
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>Machine Learning Specialist</h3>
-          <p>Coursera - 2021</p>
-        </div>
-      </div>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
 
-      <!-- Certificado Kubernetes -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          🐳
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>Certified Kubernetes Administrator</h3>
-          <p>Linux Foundation - 2022</p>
-        </div>
-      </div>
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
 
-      <!-- Certificado Python -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #3366cc 0%, #00cc99 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          🐍
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>Advanced Python for Data Science</h3>
-          <p>Udacity - 2020</p>
-        </div>
-      </div>
+    // Contact Form Handler
+    const contactForm = document.getElementById('contactForm');
+    const formMessage = document.getElementById('formMessage');
 
-      <!-- Certificado SQL -->
-      <div class="gallery-item">
-        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
-          🗄️
-        </div>
-        <div class="gallery-overlay">
-          <div>Clique para ver detalhes</div>
-        </div>
-        <div class="gallery-info">
-          <h3>SQL for Data Analysis</h3>
-          <p>Coursera - 2020</p>
-        </div>
-      </div>
-    </div>
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
 
-    <!-- Instructions -->
-    <div style="margin-top: 3rem; padding: 2rem; background: var(--color-bg-secondary); border-radius: 15px; text-align: center;">
-      <h3 style="color: var(--color-primary); margin-bottom: 1rem;">📄 Visualizar em PDF</h3>
-      <p style="color: var(--color-text-light); margin-bottom: 1rem;">
-        Para visualizar os diplomas e certificados em PDF de alta resolução, verifique a pasta <code style="background: var(--color-bg); padding: 0.2rem 0.5rem; border-radius: 5px;">/diplomas</code> do repositório.
-      </p>
-      <a href="https://github.com/DenilsonPaco98/portfolio-paco.github.io/tree/main/diplomas" target="_blank" class="btn btn-primary">
-        Ver PDFs no GitHub
-      </a>
-    </div>
-  </section>
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
 
-  <!-- Footer -->
-  <footer>
-    <div class="social-links">
-      <a href="https://github.com" target="_blank">🐙 GitHub</a>
-      <a href="https://linkedin.com" target="_blank">💼 LinkedIn</a>
-      <a href="https://twitter.com" target="_blank">𝕏 Twitter</a>
-      <a href="mailto:denilson@example.com">✉️ Email</a>
-    </div>
-    <p>&copy; 2024-2025 Denilson Paco Quispe. Todos os direitos reservados.</p>
-  </footer>
+      // Compose mailto link
+      const mailtoLink = `mailto:denilson.paco@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
+      
+      // Show message
+      formMessage.textContent = 'Opening your email client...';
+      formMessage.style.display = 'block';
+      formMessage.style.color = 'var(--accent)';
 
-  <script src="assets/js/script.js"></script>
+      // Open email
+      window.location.href = mailtoLink;
+
+      // Reset form
+      setTimeout(() => {
+        contactForm.reset();
+        formMessage.style.display = 'none';
+      }, 1000);
+    });
+  </script>
 </body>
 </html>
