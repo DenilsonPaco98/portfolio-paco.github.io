@@ -1,7 +1,7 @@
 {
   "name": "portfolio-paco",
-  "version": "1.0.1",
-  "description": "Denilson Paco Quispe - Data Engineer Portfolio",
+  "version": "2.0.0",
+  "description": "Denilson Paco Quispe - Machine Learning Engineer Portfolio",
   "main": "index.html",
   "scripts": {
     "start": "python -m http.server 8000",
@@ -12,9 +12,13 @@
   },
   "keywords": [
     "portfolio",
-    "data-engineer",
-    "aws",
-    "cloud"
+    "machine-learning",
+    "deep-learning",
+    "computer-vision",
+    "data-science",
+    "ai",
+    "tensorflow",
+    "pytorch"
   ],
   "author": "Denilson Paco Quispe",
   "license": "MIT"

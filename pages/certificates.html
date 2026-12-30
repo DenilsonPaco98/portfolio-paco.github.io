@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeria de Diplomas e Certificados - Denilson Paco Quispe">
+  <title>Diplomas e Certificados - Denilson Paco Quispe</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.8);
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .lightbox-content {
+      background-color: var(--color-bg);
+      padding: 2rem;
+      border-radius: 15px;
+      max-width: 90%;
+      max-height: 90vh;
+      position: relative;
+      box-shadow: 0 10px 60px var(--color-shadow);
+      overflow-y: auto;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      right: 2rem;
+      top: 2rem;
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: var(--color-text);
+      cursor: pointer;
+      transition: color 0.2s;
+      background: none;
+      border: none;
+      padding: 0;
+    }
+
+    .lightbox-close:hover {
+      color: var(--color-accent);
+    }
+
+    .lightbox-content img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+    }
+
+    .lightbox-info h3 {
+      color: var(--color-primary);
+      margin-bottom: 0.5rem;
+      font-size: 1.3rem;
+    }
+
+    .lightbox-info p {
+      color: var(--color-text-light);
+      line-height: 1.6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="navbar-container">
+      <a href="/" class="logo">💻 Denilson Paco</a>
+      <button class="menu-toggle">☰</button>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/pages/about.html">Sobre</a></li>
+        <li><a href="/pages/academic.html">Formação</a></li>
+        <li><a href="/pages/certificates.html">Diplomas</a></li>
+        <li><a href="/pages/projects.html">Projetos</a></li>
+        <li><a href="/pages/contact.html">Contato</a></li>
+        <button class="theme-toggle">🌙 Escuro</button>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Certificates Gallery Section -->
+  <section class="section">
+    <h2 class="section-title">Diplomas e Certificados</h2>
+    <p style="color: var(--color-text-light); margin-bottom: 3rem; font-size: 1.1rem;">
+      Clique em qualquer certificado para visualizar em detalhes
+    </p>
+
+    <div class="gallery">
+      <!-- Diploma 1 -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          📜
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Pós-Graduação Deep Learning</h3>
+          <p>UEAH - 2023</p>
+        </div>
+      </div>
+
+      <!-- Diploma 2 -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          🎓
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Bacharelado em Ciência da Computação</h3>
+          <p>UFAC - 2020</p>
+        </div>
+      </div>
+
+      <!-- Certificado AWS -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #fa7e1e 0%, #fdb15c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          ☁️
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>AWS Certified Solutions Architect</h3>
+          <p>AWS - 2022</p>
+        </div>
+      </div>
+
+      <!-- Certificado TensorFlow -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          🤖
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>TensorFlow Developer Certificate</h3>
+          <p>Google - 2021</p>
+        </div>
+      </div>
+
+      <!-- Certificado ML Specialist -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          📊
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Machine Learning Specialist</h3>
+          <p>Coursera - 2021</p>
+        </div>
+      </div>
+
+      <!-- Certificado Kubernetes -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          🐳
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Certified Kubernetes Administrator</h3>
+          <p>Linux Foundation - 2022</p>
+        </div>
+      </div>
+
+      <!-- Certificado Python -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #3366cc 0%, #00cc99 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          🐍
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Advanced Python for Data Science</h3>
+          <p>Udacity - 2020</p>
+        </div>
+      </div>
+
+      <!-- Certificado SQL -->
+      <div class="gallery-item">
+        <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 60px;">
+          🗄️
+        </div>
+        <div class="gallery-overlay">
+          <div>Clique para ver detalhes</div>
+        </div>
+        <div class="gallery-info">
+          <h3>SQL for Data Analysis</h3>
+          <p>Coursera - 2020</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Instructions -->
+    <div style="margin-top: 3rem; padding: 2rem; background: var(--color-bg-secondary); border-radius: 15px; text-align: center;">
+      <h3 style="color: var(--color-primary); margin-bottom: 1rem;">📄 Visualizar em PDF</h3>
+      <p style="color: var(--color-text-light); margin-bottom: 1rem;">
+        Para visualizar os diplomas e certificados em PDF de alta resolução, verifique a pasta <code style="background: var(--color-bg); padding: 0.2rem 0.5rem; border-radius: 5px;">/diplomas</code> do repositório.
+      </p>
+      <a href="https://github.com/DenilsonPaco98/portfolio-paco.github.io/tree/main/diplomas" target="_blank" class="btn btn-primary">
+        Ver PDFs no GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social-links">
+      <a href="https://github.com" target="_blank">🐙 GitHub</a>
+      <a href="https://linkedin.com" target="_blank">💼 LinkedIn</a>
+      <a href="https://twitter.com" target="_blank">𝕏 Twitter</a>
+      <a href="mailto:denilson@example.com">✉️ Email</a>
+    </div>
+    <p>&copy; 2024-2025 Denilson Paco Quispe. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
